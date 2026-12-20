@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Memory</title>
+</head>
+<body>
+   <header class="top">
+    <details class="menu">
+      <summary class="btn-level">Ур сложности &gt;</summary>
+      <div class="list">
+        <a href="#easy">Лёгкий (36 карт)</a>
+        <a href="#medium">Средний (64 карты)</a>
+        <a href="#hard">Сложный (100 карт)</a>
+      </div>
+    </details>
+    <details class="menu right">
+      <summary class="btn-records">таблица</summary>
+      <div class="list records">
+        <table>
+          <tr><th>Уровень</th><th>Время</th></tr>
+          <tr><td>Лёгкий (36)</td><td>2:00</td></tr>
+          <tr><td>Средний (64)</td><td>5:00</td></tr>
+          <tr><td>Сложный (100)</td><td>8:00</td></tr>
+        </table>
+      </div>
+    </details>
+  </header>
+  <main class="main">
+    <div class="timer">
+        <h1> Таймер: 0:00</h1>
+    </div>
+    <div class="abilities">
+        <h1>Cпособности</h1>
+        <div class="skills_cards">
+        <button class="skill1" type="button">
+            <img src="assets/Slogan placeholder 1.png">
+        </button>
+        <button class="skill2" type="button">
+        <img src="assets/Slogan placeholder 2.png">
+        </button> 
+        </div>
+    </div>
+    <div class="board x6">
+      <div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div>
+      <div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div>
+      <div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div>
+      <div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div>
+      <div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div>
+      <div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div>
+    </div>
+    <aside class="info-panel" id="infoPanel">
+  <button class="close-panel" id="closePanel" type="button">✕ Закрыть</button>
+  <img id="panelImg" src="" alt="Персонаж">
+  <h2 id="panelTitle">Имя персонажа</h2>
+  <p id="panelDesc">Описание персонажа...</p>
+</aside>
+  </main>
+  <script src="script.js"></script> 
+</body>
+</html>
