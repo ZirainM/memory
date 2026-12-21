@@ -43,15 +43,16 @@ body {
 }
 
 .btn-level {
-  background: #ebebf5;
-  color: #4a4b65;
-  font-weight: bold;
+  background: #FFE35B;
+  color: #000000;
+  font-weight: 500;
+  border: 2px solid #000000;
   padding: 8px 16px;
 }
 
 .btn-records {
-  background: #fff;
-  border: 1px solid #e2e4ec;
+  background: #FFE35B;
+  border: 2px solid #000000;
   padding: 8px 20px;
 }
 
